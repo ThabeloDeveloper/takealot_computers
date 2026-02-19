@@ -1,0 +1,13 @@
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\bin\Debug\Takealot Computers.exe.config
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\bin\Debug\Takealot Computers.exe
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\bin\Debug\Takealot Computers.pdb
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\bin\Debug\Takealot Computers.xml
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot_Computers.form.resources
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot_Computers.Resources.resources
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot Computers.vbproj.GenerateResource.cache
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot Computers.vbproj.CoreCompileInputs.cache
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot Computers.exe
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot Computers.xml
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot Computers.pdb
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot Computers.vbproj.AssemblyReference.cache
+C:\Users\STUDENT\source\repos\Takealot Computers\Takealot Computers\obj\Debug\Takealot Computers.exe.config
